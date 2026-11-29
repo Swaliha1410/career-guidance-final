@@ -1,0 +1,32 @@
+{
+    "imran123": {
+        "username": "imran123",
+        "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+        "email": "imran@gmail.com",
+        "full_name": "imran",
+        "phone": "8849305026",
+        "linked_students": [
+            "sskk123",
+            "swalihaaa123"
+        ],
+        "notifications": [],
+        "max_education_budget": 0,
+        "parent_suggested_careers": {},
+        "created_at": "2026-02-19T21:28:48.447296"
+    },
+    "oo123": {
+        "username": "oo123",
+        "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+        "email": "salushaikh1410@gmail.com",
+        "full_name": "ss",
+        "phone": "778",
+        "linked_students": [
+            "sskk123",
+            "ds123"
+        ],
+        "notifications": [],
+        "max_education_budget": 0,
+        "parent_suggested_careers": {},
+        "created_at": "2026-02-19T21:28:48.447307"
+    }
+}
